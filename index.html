@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giới thiệu bản thân</title>
+<style>
+  body { font-family: "Times New Roman", serif; max-width: 900px; margin: 20px auto; padding: 0 16px; }
+  .top { display: flex; align-items: center; gap: 40px; flex-wrap: wrap; }
+  .avatar { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; background: wheat; }
+  .info h3 { margin: 0 0 8px; }
+  .info ul { margin: 0; padding-left: 24px; }
+  .buttons { display: flex; gap: 8px; margin-top: 16px; }
+  .buttons a { width: 80px; height: 80px; border-radius: 50%; color: white; text-decoration: none;
+               display: flex; align-items: center; justify-content: center; font-size: 14px; }
+  .b1 { background: blue; }
+  .b2 { background: red; }
+  .b3 { background: yellowgreen; }
+  .video {display: block; margin: 20px auto; width: 100%; max-width: 560px; aspect-ratio: 16 / 9; border: 0;}
+  .daily { margin: 28px 0 40px; }
+  .daily-cap { color: #555; margin-top: -6px; }
+  .daily-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .daily-anh { margin: 0; overflow: hidden; border-radius: 14px; background: #f5f5f5;
+                box-shadow: 0 3px 12px rgba(0,0,0,.10); }
+  .daily-anh img { display: block; width: 100%; height: 230px; object-fit: cover; }
+  .daily-anh figcaption { padding: 10px 12px; font-size: 15px; color: #333; }
+  @media (max-width: 560px) {
+    .daily-grid { grid-template-columns: 1fr; gap: 14px; }
+    .daily-anh img { height: 240px; }
+  } 
+</style>
+</head>
+<body>
+
+<div class="top">
+  <img class="avatar" src="avatar.jpg" alt="Ảnh đại diện">
+  <div class="info">
+    <h3 id="tieusu">Tóm tắt tiểu sử</h3>
+    <ul>
+            <li>Họ tên: Trang Phú Vinh</li>
+            <li>Ngày sinh 9/10/2009 </li>
+            <li>Quê quán: Tây Ninh  </li>
+            <li>Học tại: Trường THPT Rạch Kiến</li>
+            <li>Sở thích: Chơi cầu long</li>
+            <li>Ước mơ: Trở thành nhà vô địch cầu lông</li>
+        </ul>
+        <div class="buttons">
+            <a class="b1" href="#tieusu">Tiểu sử</a>
+            <a class="b2" href="#sothich">Sở thích</a>
+            <a class="b3" href="#uocmo">Ước mơ</a>
+        </div>
+    </div>
+</div>
+<h3 style="clear: both" id=ts2">Giới thiệu bản thân </h3>
+<p style="text-align: justify">
+​Chào cô và các bạn! Em tên là Trang Phú Vinh. Em là một người hòa đồng, vui tính và yêu thích thể thao. Hiện tại, em đang tìm hiểu về HTML và tạo một trang web giới thiệu bản thân mình.
+</p>
+
+<h3>Đây là facebook của em</h3>
+<ul>
+    <li><a href="https://www.facebook.com/phuvinh.trang?mibextid=wwXIfr&rdid=uNjGdqB0hND4ndn1&share_url=https%253A%252F%252Fwww.facebook.com%252Fshare%252F1Pz5iCxREm%252F%253Fmibextid%253DwwXIfr">Phú Vinh</a></li>
+   
+</ul>
+<h3>Nhạc em thích:</h3>
+<audio controls><source src="tinhve.mp3" type="audio/mpeg"></audio>
+<br><br><br>
+<section class="daily" id="daily">
+  <h3>Dưới đây là một số ảnh daily của em</h3>
+  <p class="daily-cap">Một vài khoảnh khắc thường ngày và những điều em yêu thích.</p>
+  <div class="daily-grid">
+    <figure class="daily-anh">
+      <img src="anh1.jpg" alt="Khoảnh khắc trên sân cầu lông">
+    </figure>
+    <figure class="daily-anh">
+      <img src="anh2.jpg" alt="Vinh đang chơi cầu lông">
+    </figure>
+    <figure class="daily-anh">
+      <img src="anh3.jpg" alt="Vợt và giày cầu lông">
+    </figure>
+    <figure class="daily-anh">
+      <img src="anh4.jpg" alt="Bữa ăn cùng bạn bè">
+    </figure>
+  </div>
+</section>
+</body>
+</html>
